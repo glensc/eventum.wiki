@@ -1,20 +1,15 @@
-![Welcome Screen](Eventum-Profile.jpg "fig:Welcome Screen") Eventum is a user-friendly and flexible issue tracking system that can be used by a support department to track incoming technical support requests, or by a software development team to quickly organize tasks and bugs.
+_This wiki is being updated and restructured._  
+_Original content was moved from an older wiki site._
+
+![](https://launchpadlibrarian.net/41243495/64.png)
+
+# What is Eventum
+
+Eventum is a user friendly and very flexible issue tracking system, that can be used by a support department to track incoming technical support requests, or by a software development team to quickly organize tasks and bugs.
 
 * * * * *
-
-The Eventum project is hosted on [Launchpad](https://launchpad.net/eventum/).
-
-The source code is available through the [GPL license](License "wikilink").
-
-Browse the [Eventum source](https://code.launchpad.net/~eventum-developers/eventum/trunk)
-
-You can download the dev source directly from [Launchpad](https://launchpad.net/eventum) using [Bazaar](http://bazaar-vcs.org).
-
-
-`bzr clone lp:eventum`
-
-* * * * *
-# New Documentations - brian
+# New Documentation
+_Under Construction_
 
 * Basic User Information
  * [[Creating Issues|Basic-User:-Creating-Issues]]
@@ -26,8 +21,44 @@ You can download the dev source directly from [Launchpad](https://launchpad.net/
  * [[RSS Feeds|Basic-User:-RSS-feeds]]
  * [[Reports|Basic-User:-Reporting-System]]
  * [[Working with Issues|Basic-User:-Working-with-Issues]]
+* System Administration
+ * Installation
+    * [[System Requirements|Prerequisites]]
+    * Download the latest release ___[[here|https://github.com/eventum/eventum/releases/latest]]___.
+    * [[Doing a Fresh Install|System-Admin:-Doing-a-fresh-install]]
+      * [[Troubleshooting: Displaying PHP Errors|System-Admin:-Displaying-PHP-errors]]
+      * [[Installation Notes|System-Admin:-Installation-Notes]]
+    * [[Email Intergration|System-Admin:-Email-integration]]
+    * [[Email Routing Interface|System-Admin:-Email-Routing-Interface]]
+ * [[General Setup|System-Admin:-General-Setup]]
+ * [[Adding Users|System-Admin:-Users]]
+ * [[Adding cron entries|System-Admin:-Adding-a-cron-entry]]
+ * [[SCM Intergration|System-Admin:-SCM-integration]]
+ * [[Add Timeout - Outgoing SMTP (171)|System-Admin:-Add-a-timeout-for-outgoing-smtp-connections-171]]
+ * [[Add Timeout - Outgoing SMTP|System-Admin:-Add-a-timeout-for-outgoing-smtp-connections]]
+ * [[Become Super Administrator|System-Admin:-Become-Super-Administrator]]
+ * [[Custom Fields|System-Admin:-Custom-Fields]]
+ * [[Extending and Intergrating|System-Admin:-Extending-and-Integrating-Eventum]]
+ * [[Full Text Search|System-Admin:-Fulltext-Search]]
+ * [[Full Text Search|System-Admin:-Setting-up-fulltext-searching]]
+ * [[Subversion Intergrations|System-Admin:-Subversion-integration]]
+ * [[Workflow API|System-Admin:-Workflow-API]]
+* Advanced System Documentation
+ * [[Custom Field API|System-Advanced:-CustomFieldAPI]]
+ * [[Customer API|System-Advanced:-Customer-API]]
+ * [[Dynamic Custom Fields|System-Advanced:-DynamicCustomFieldExample]]
+ * [[Importing Users|System-Advanced:-Import-Users]]
+ * [[IRC Bot|System-Advanced:-Using-the-IRC-bot]]
+ * [[Link Filters|System-Advanced:-Manage-Link-Filters]]
+ * [x] [[Localization|System-Advanced:-Localization]]
+ * [[Workflow: Docs|System-Advanced:-WorkflowDocumentation]]
+ * [[Workflow: Examples|System-Advanced:-WorkflowExamples]]
+ * [x] [[Patches and Modifications|System Advanced:-Patches]]
+   
 
-Documentation
+* * * * *
+_Original Documentation_  
+_**Most of these links are broken**_
 -------------
 
 -   Installation
